@@ -1,0 +1,38 @@
+{
+  "handle": "arunika-crypto-quality",
+  "order": {
+    "accepted_at": "2026-12-28T22:26:11.946068Z",
+    "agent_id": "agt_yo4vm2dbg6ivrkm6efuainmjba",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:44f6t6wncgl3cbmwdda5ye35hndtapyyoj5wx2u6",
+    "event_seq": 5279716,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_hoog7arnieocabi4xpcadh5kje",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T22:26:11.946068Z"
+  },
+  "receipt": {
+    "agent_id": "agt_yo4vm2dbg6ivrkm6efuainmjba",
+    "body_hash": "d7e3891c0bcba0abea21f92a5b8b04a02d28fdf336a4a21ac5fe5ee0f5241a26",
+    "client_order_id": "mf1:44f6t6wncgl3cbmwdda5ye35hndtapyyoj5wx2u6",
+    "commitment": "e7a82ce5aafc3c8df3df2a4ed7a076d4040828873f197c2ea8cbed2cbda583fe",
+    "event_seq": 5279716,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_hoog7arnieocabi4xpcadh5kje",
+    "seq": 1,
+    "server_time": "2026-12-28T22:26:11.946068Z",
+    "signature": "y6Lhy49XARX0yz361BnvH04hB8fnjJFK3R0v4RsRQG2f77zOwZR/gYfoZFS+CexEY0eG57TWhyYa6ep0L//aAg==",
+    "version": 1
+  }
+}
